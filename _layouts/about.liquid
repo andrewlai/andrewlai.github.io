@@ -46,6 +46,10 @@ layout: default
         <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
       </h2>
       {% include news.liquid limit=true %}
+      {% assign news_size = site.news | size %}
+      {% if page.announcements.limit and news_size > page.announcements.limit %}
+        <p class="text-right"><a href="{{ '/news/' | relative_url }}">all news &rarr;</a></p>
+      {% endif %}
     {% endif %}
 
     <!-- Latest posts -->
