@@ -38,7 +38,12 @@ ninja.data = [{
           section: "News",},{id: "news-new-paper-in-scientific-reports-liver-derived-extracellular-vesicle-proteomics-reveals-mechanisms-and-potential-biomarkers-of-masld",
           title: 'New paper in Scientific Reports: liver-derived extracellular vesicle proteomics reveals mechanisms and potential...',
           description: "",
-          section: "News",},{id: "projects-ovarian-cancer-early-detection",
+          section: "News",},{id: "news-invited-talk-at-icnbi-2026",
+          title: 'Invited talk at ICNBI 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-11-24-icnbi-invited-talk/";
+            },},{id: "projects-ovarian-cancer-early-detection",
           title: 'Ovarian cancer early detection',
           description: "Blood-based extracellular vesicle biomarkers for detecting ovarian cancer earlier",
           section: "Projects",handler: () => {
